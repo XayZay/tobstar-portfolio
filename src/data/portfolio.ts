@@ -59,7 +59,6 @@ export const profile = {
   github: "https://github.com/XayZay",
   linkedin: "https://www.linkedin.com/in/oluwatobilobaoyeyemi",
   resumeUrl: "/documents/Oyeyemi_Oluwatobiloba_CV.pdf",
-  availability: "Open to junior engineering roles",
   /** Hero supporting copy. Specific, not aspirational filler. */
   positioning:
     "Engineer focused on cloud engineering and architecture.",
@@ -817,7 +816,7 @@ export const about = {
 
 export const contact = {
   heading: "Open to the next problem.",
-  body: "If you're building infrastructure, backend systems or security tooling, I'd like to hear about it. I'm looking for junior engineering roles where I can work on systems that actually run.",
+  body: "If you're building infrastructure, backend systems or security tooling, I'd like to hear about it. I'm focused on work involving systems that actually run.",
   links: [
     { label: "Email", value: profile.email, href: `mailto:${profile.email}` },
     { label: "GitHub", value: "github.com/XayZay", href: profile.github },

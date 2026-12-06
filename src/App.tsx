@@ -18,7 +18,7 @@ const resolve = (path: string) => {
       element: <Index />,
       title: `${profile.name} — Cloud Engineering, Infrastructure & Security`,
       description:
-        "Junior engineer working across cloud infrastructure, networking, backend systems and security. Networking and cybersecurity foundations, extending into AWS and infrastructure engineering.",
+        "Engineer focused on cloud engineering and architecture, with experience across infrastructure, networking, backend systems and security.",
     };
   }
 

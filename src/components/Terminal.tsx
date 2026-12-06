@@ -13,7 +13,7 @@ const BANNER: Line[] = [
 const COMMANDS: Record<string, string[]> = {
   whoami: ["oluwatobiloba"],
   focus: ["cloud / infrastructure / security"],
-  status: ["open_to_work — junior engineering roles"],
+  status: ["focus — cloud engineering / architecture"],
   stack: [
     "cloud      aws · docker · nginx",
     "network    huawei · cisco · pfsense",
